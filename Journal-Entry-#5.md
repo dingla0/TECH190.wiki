@@ -1,0 +1,1 @@
+Have been trying to fix all the bugs in the game this week. Will be working on tutorial mode for most of the day and will hopefully will have it done by tomorrow. Otherwise have been making aesthetic choices and adding BGM music. 
