@@ -1,0 +1,1 @@
+Finally finished the game. Implemented all that I wanted to including tutorial system, classic, 6x6, and endless. It's been a blast. Most of my thoughts regarding this process can be found in my video. Was a great experience, would love to do this again.
